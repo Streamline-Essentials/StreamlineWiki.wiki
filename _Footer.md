@@ -1,0 +1,1 @@
+You can ask for support on the discord server [[HERE]](https://discord.gg/wR6DvuzxTr 'Link to our discord')

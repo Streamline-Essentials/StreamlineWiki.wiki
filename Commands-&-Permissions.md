@@ -2,7 +2,7 @@
 
 ***
 
-### Basic
+### Basic Commands
 | Command              | Description               | Format                          | Permission                             |
 | -------------------- | ------------------------- | ------------------------------- | -------------------------------------- |
 | `/streamline-reload` | Reloads entireStreamLine. | `/streamline-reload`            | `streamline.command.streamline-reload` |

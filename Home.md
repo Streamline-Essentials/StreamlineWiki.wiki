@@ -10,3 +10,7 @@ Follow [these](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/API)
 
 ## Advanced user?
 [Here](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Advanced) are some helpful things for you.
+
+## Links
+SpigotMC: Coming soon!
+Discord: [discord.gg/wR6DvuzxTr](https://discord.gg/wR6DvuzxTr)

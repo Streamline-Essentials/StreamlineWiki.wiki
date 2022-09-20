@@ -3,14 +3,15 @@
 This will be made fully once the plugin releases!
 
 ## First installation?
-Follow [these](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/First-installation) instructions.
+Follow instructions [here](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/First-installation).
 
 ## Need help with the API?
-Follow [these](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/API) docs.
+Deep knowledge can be found [here](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/API).
 
 ## Advanced user?
-[Here](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Advanced) are some helpful things for you.
+Get more out of your proxy using [this](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Advanced) guide.
 
 ## Links
-SpigotMC: Coming soon!
-Discord: [discord.gg/wR6DvuzxTr](https://discord.gg/wR6DvuzxTr)
+SpigotMC: [Click Here!](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)
+
+Discord: [Click Here!](https://discord.gg/wR6DvuzxTr)

@@ -25,12 +25,10 @@ With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www
 # Bot Setup
 Create a new application at https://discord.com/developers/applications/ by clicking **New Application**. Choose a name for your bot and click **Create**.
 ![Create Application](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/new-application.png)
-
+![Create Bot](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/name-it.png)
 
 Under the Settings tab, click **Bot**. Then click **Add Bot** and confirm with **Yes, do it**!
 Keep `PUBLIC BOT` unchecked so only you can invite the bot to the server.
-
-![Create Bot](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/name-it.png)
 
 
 Copy the `Client ID` from the application's `General Information` page.

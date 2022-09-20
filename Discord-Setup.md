@@ -11,7 +11,7 @@ With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www
 # Developer Mode
 > Go to the `Advanced` tab and enable `Developer Mode` so you can use the `Copy ID` feature!
 
-![Developer Mode](https://i.ibb.co/cvYWNBD/image.png)
+![Developer Mode](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/developer-mode.png)
 
 # Installation
 1. If your server is running, stop your server.
@@ -24,19 +24,18 @@ With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www
 
 # Bot Setup
 Create a new application at https://discord.com/developers/applications/ by clicking **New Application**. Choose a name for your bot and click **Create**.
-
-![Create Application](https://i.ibb.co/tH4JRfR/image.png)
+![Create Application](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/new-application.png)
 
 
 Under the Settings tab, click **Bot**. Then click **Add Bot** and confirm with **Yes, do it**!
 Keep `PUBLIC BOT` unchecked so only you can invite the bot to the server.
 
-![Create Bot](https://ibb.co/5hmgfHV)
+![Create Bot](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/name-it.png)
 
 
 Copy the `Client ID` from the application's `General Information` page.
 
-![Copy Client Id](https://i.ibb.co/KzWCmBP/image.png)
+![Copy Client Id](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/application-id.png)
 
 
 Paste the Client ID after `client_id=` in this link: `https://discord.com/oauth2/authorize?scope=bot&permissions=8&client_id=`.

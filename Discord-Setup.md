@@ -2,6 +2,7 @@
 > * [Installation](#installation)
 > * [Bot Setup](#bot-setup)
 > * [Plugin Setup](#plugin-setup)
+> * [Route Setup](#setting-and-removing-channel-routes)
 
 # Introduction
 Ever wanted to link Discord to your Minecraft server or your Minecraft server to Discord? Look no further!

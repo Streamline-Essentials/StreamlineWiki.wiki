@@ -72,3 +72,7 @@ bot:
     value: "**>>help** for help!"
 ```
 
+# Setting and Removing Channel Routes
+A `Route` is a connection between two types of `EndPoint`s, but for simplicity's sake, just think of it like a tunnel between two different rooms; where the "rooms" are `EndPoint`s, but the tunnel only goes one direction.
+
+MORE TO BE ADDED SOON!

@@ -31,6 +31,7 @@ These are the current download links to all modules.
 ### Streamline Utilities Module
 > This is a module focused on providing helpful features in maintaining a Minecraft server -- especially one using Streamline.
 > Author: Quaintified
+
 Link: <link here>
 
 ### Streamline Messaging Module
@@ -40,9 +41,10 @@ Link: <link here>
 > * Cross-network messaging.
 > * Customizable chat rooms such as, but not limited to: staff chat, builders chat, global, local, or custom.
 > * Ability to add, remove, or block friends. Very similarly to Hypixel.
+
 Link: <link here>
 
-### Streamline Groups
+### Streamline Groups Module
 > This is a module focused on providing features regarding groups such as guilds or parties.
 > Author: Quaintified
 > Currently offers:
@@ -51,6 +53,7 @@ Link: <link here>
 >     * Completely customize groups' roles and their permissions.
 >     * Guild specific:
 >         * Rename, customize guild leveling.
+
 Link: <link here>
 
 ### Streamline Discord Module
@@ -65,6 +68,7 @@ Link: <link here>
 >     * Completely customize groups' roles and their permissions.
 >     * Guild specific:
 >         * Rename, customize guild leveling.
+
 Link: <link here>
 
 # Installation

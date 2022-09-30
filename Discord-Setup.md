@@ -76,4 +76,48 @@ bot:
 # Setting and Removing Channel Routes
 A `Route` is a connection between two types of `EndPoint`s, but for simplicity's sake, just think of it like a tunnel between two different rooms; where the "rooms" are `EndPoint`s, but the tunnel only goes one direction.
 
-MORE TO BE ADDED SOON!
+### Setting.
+In Discord, in the channel you want to link with Minecraft, type the command: `<prefix><channel-command-alias> set <type> <identifier>`
+> * <prefix> is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
+> * <channel-command-alias> is an alias of the discord-command 'channel'. By default, you can use `ch`.
+> * <type> is one of the types outlined below.
+> * <identifier> is an identifier as described below depending on the <type>.
+
+### Removing.
+In Discord, in the channel you want to unlink from Minecraft, type the command: `<prefix><channel-command-alias> remove <type> <identifier>`
+> * <prefix> is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
+> * <channel-command-alias> is an alias of the discord-command 'channel'. By default, you can use `ch`.
+> * <type> is one of the types outlined below.
+> * <identifier> is an identifier as described below depending on the <type>.
+
+### `EndPoint` Types.
+<b>Native with Streamline Discord Module</b>
+`GLOBAL_NATIVE`
+* Identifier: none.
+* Global message.
+
+`SPECIFIC_NATIVE`
+* Identifier: server name.
+* Localized message to one server.
+
+`PERMISSION`
+* Identifier: permission.
+* Message to everyone on the Minecraft server with a specific permission.
+
+`DISCORD_TEXT`
+* Identifier: channel id (as stringed long).
+* Message to be sent a specific discord text channel identified by the channel id.
+
+<b>With Streamline Guild Module</b>
+`GUILD`
+* Identifier: guild uuid.
+* Message to everyone in specified guild.
+
+`PARTY`
+* Identifier: party uuid.
+* Message to everyone in specified party.
+
+<b>With Streamline Messaging Module</b>
+`SPECIFIC_HANDLED`
+* Identifier: chat channel identifier.
+* Message to everyone in specified chat channel.

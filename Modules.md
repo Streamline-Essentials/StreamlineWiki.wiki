@@ -32,7 +32,7 @@ These are the current download links to all modules.
 > This is a module focused on providing helpful features in maintaining a Minecraft server -- especially one using Streamline.
 > Author: Quaintified
 
-Link: <link here>
+Link: [click here](https://www.spigotmc.org/resources/105543/)
 
 ### Streamline Messaging Module
 > This is a module focused on providing messaging features.
@@ -42,7 +42,7 @@ Link: <link here>
 > * Customizable chat rooms such as, but not limited to: staff chat, builders chat, global, local, or custom.
 > * Ability to add, remove, or block friends. Very similarly to Hypixel.
 
-Link: <link here>
+Link: [click here](https://www.spigotmc.org/resources/105542/)
 
 ### Streamline Groups Module
 > This is a module focused on providing features regarding groups such as guilds or parties.

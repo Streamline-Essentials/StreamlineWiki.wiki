@@ -69,7 +69,7 @@ Link: <link here>
 >     * Guild specific:
 >         * Rename, customize guild leveling.
 
-Link: <link here>
+Link: [click here](https://www.spigotmc.org/resources/105540/)
 
 # Installation
 ### Recommended Installation (Stops the Server)

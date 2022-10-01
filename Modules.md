@@ -54,7 +54,7 @@ Link: <link here>
 >     * Guild specific:
 >         * Rename, customize guild leveling.
 
-Link: <link here>
+Link: [click here](https://www.spigotmc.org/resources/105541/)
 
 ### Streamline Discord Module
 > This is a module focused on providing Discord integration for your server.

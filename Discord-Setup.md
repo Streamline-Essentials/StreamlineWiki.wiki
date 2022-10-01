@@ -7,7 +7,7 @@
 # Introduction
 Ever wanted to link Discord to your Minecraft server or your Minecraft server to Discord? Look no further!
 
-With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)) and one of its modules ([found here](https://www.mediafire.com/folder/fmduksvzxqlcu/modules)) called 'StreamlineDiscord', you can do just that!
+With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)) and one of its modules ([found here](https://www.spigotmc.org/resources/105540/)) called 'StreamlineDiscord', you can do just that!
 
 # Developer Mode
 > Go to the `Advanced` tab and enable `Developer Mode` so you can use the `Copy ID` feature!

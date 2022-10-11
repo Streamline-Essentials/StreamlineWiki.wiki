@@ -1,52 +1,62 @@
 ### Table of Content:
-> * [Installation](#installation)
-> * [Bot Setup](#bot-setup)
-> * [Plugin Setup](#plugin-setup)
-> * [Route Setup](#setting-and-removing-channel-routes)
+> * [**Installation**](#installation)
+> * [**Bot Setup**](#bot-setup)
+> * [**Plugin Setup**](#plugin-setup)
+> * [**Route Setup**](#setting-and-removing-channel-routes)
 
 # Introduction
-Ever wanted to link Discord to your Minecraft server or your Minecraft server to Discord? Look no further!
+Ever wanted to **link Discord to your Minecraft server** or **your Minecraft server to Discord**? *Look no further!*
 
-With the 'StreamlineCore' Java Minecraft server plugin ([found here](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)) and one of its modules ([found here](https://www.spigotmc.org/resources/105540/)) called 'StreamlineDiscord', you can do just that!
+With the `StreamlineCore` **Java Minecraft** server plugin ([**found here**](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)) and one of its `Modules` ([**found here**](https://www.spigotmc.org/resources/105540/)) called `StreamlineDiscord`, *you can do just that*!
 
 # Developer Mode
 > Go to the `Advanced` tab and enable `Developer Mode` so you can use the `Copy ID` feature!
 
-![Developer Mode](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/developer-mode.png)
+![Developer Mode](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/developer-mode.png?raw=true)
 
 # Installation
-1. If your server is running, stop your server.
-2. Put the StreamlineDiscord Module into the `plugins\StreamlineAPI\modules` folder on your server.
+1. Stop your server if it is running.
+2. Put the `StreamlineDiscord` `Module` into your modules folder on your server.
 3. Restart your server to assure the module loaded properly.
 4. Stop your server again.
-5. Edit the configurations for the StreamlineDiscord Module to your liking (if you need help, see below).
+5. Edit the configurations for the `StreamlineDiscord` `Module` to your liking (if you need help, *see below*).
 6. Start your server again.
-7. Enjoy the benefits!
 
 # Bot Setup
-Create a new application at https://discord.com/developers/applications/ by clicking **New Application**. Choose a name for your bot and click **Create**.
-![Create Application](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/new-application.png)
-![Create Bot](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/name-it.png)
+1. Create a new application by clicking **New Application** at [**this link**](https://discord.com/developers/applications/).
 
-Under the Settings tab, click **Bot**. Then click **Add Bot** and confirm with **Yes, do it**!
-Keep `PUBLIC BOT` unchecked so only you can invite the bot to the server.
-![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/add-bot.png)
-![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/yes-do-it.png)
+![Create Application](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/new-application.png?raw=true)
 
-Under `Privileged Gateway Intents` in the **Bot** tab, turn on all three settings.
-![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/privileges.png)
+2. Choose a name for your bot and click **Create**.
 
-Copy the `Application ID` from the application's `General Information` page.
+![Create Bot](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/name-it.png?raw=true)
 
-![Copy Application Id](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/application-id.png)
+3. Under the **Settings** tab, click **Bot**. Then click **Add Bot** and confirm with **Yes, do it**!
+   - Keep `PUBLIC BOT` unchecked so only you can invite the bot to your server.
 
-Paste the `Application ID` after `client_id=` in this link: `https://discord.com/oauth2/authorize?scope=bot&permissions=8&client_id=`. It should now look like this `https://discord.com/oauth2/authorize?scope=bot&permissions=8&client_id=871103022010277844`.
+![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/add-bot.png?raw=true)
+![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/yes-do-it.png?raw=true)
+
+4. Under `Privileged Gateway Intents` in the **Bot** tab, turn on all three settings.
+ 
+![Privileged Gateway Intents](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/privileges.png?raw=true)
+
+5. Copy the `Application ID` from the application's `General Information` page.
+
+![Copy Application Id](https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/application-id.png?raw=true)
+
+6. Paste the `Application ID` after `client_id=` in the link "`https://discord.com/oauth2/authorize?scope=bot&permissions=8&client_id=`" in your internet browser.
+   - It should now look something like this: `https://discord.com/oauth2/authorize?scope=bot&permissions=8&client_id=871103022010277844`.
+7. Complete the invitation and allow your bot to join your server.
+8. You have set up the bot!
 
 # Plugin Setup
-Open the configuration file which can be found in `plugins/StreamlineAPI/modules/streamline-discord/config.yml`.
-Copy the `Token` of the bot from the application page.
+1. Open the configuration file which can be found in your module resources folder under the `streamline-discord` folder.
+2. Copy the `Token` of the bot from the application page.
+3. Paste the token into the `config.yml` and set bot prefix and activity settings. The activity is what the bot is currently doing (will be displayed when the bot is online), it will look like "Playing... **something**" or "Streaming... **something**".
+4. You have set up the plugin!
 
-Paste the token into the `config.yml` and set bot prefix and activity settings. The activity is what the bot is currently doing (will be displayed when the bot is online), it will look like "Playing... **something**" or "Streaming... **something**".
+#### Default Configuration
 ```yml
 # Discord bot settings.
 bot:
@@ -78,20 +88,22 @@ A `Route` is a connection between two types of `EndPoint`s, but for simplicity's
 
 ### Setting.
 In Discord, in the channel you want to link with Minecraft, type the command: `<prefix><channel-command-alias> set <type> <identifier>`
-> * <prefix> is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
-> * <channel-command-alias> is an alias of the discord-command 'channel'. By default, you can use `ch`.
-> * <type> is one of the types outlined below.
-> * <identifier> is an identifier as described below depending on the <type>.
+> * `<prefix>` is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
+> * `<channel-command-alias>` is an alias of the discord-command with the identifier of `channel`. By default, you can use `ch`.
+> * `<type>` is one of the types outlined below.
+> * `<identifier>` is an identifier as described below depending on the `<type>`.
 
 ### Removing.
 In Discord, in the channel you want to unlink from Minecraft, type the command: `<prefix><channel-command-alias> remove <type> <identifier>`
-> * <prefix> is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
-> * <channel-command-alias> is an alias of the discord-command 'channel'. By default, you can use `ch`.
-> * <type> is one of the types outlined below.
-> * <identifier> is an identifier as described below depending on the <type>.
+> * `<prefix>` is the prefix in your `config.yml` file for the Discord module. By default, it is `>>`.
+> * `<channel-command-alias>` is an alias of the discord-command with the identifier of `channel`. By default, you can use `ch`.
+> * `<type>` is one of the types outlined below.
+> * `<identifier>` is an identifier as described below depending on the `<type>`.
+>   * This is optional. If left empty, it will remove all `channels` with the type provided.
 
 ### `EndPoint` Types.
 <b>Native with Streamline Discord Module</b>
+
 `GLOBAL_NATIVE`
 * Identifier: none.
 * Global message.
@@ -109,6 +121,7 @@ In Discord, in the channel you want to unlink from Minecraft, type the command: 
 * Message to be sent a specific discord text channel identified by the channel id.
 
 <b>With Streamline Guild Module</b>
+
 `GUILD`
 * Identifier: guild uuid.
 * Message to everyone in specified guild.
@@ -118,6 +131,7 @@ In Discord, in the channel you want to unlink from Minecraft, type the command: 
 * Message to everyone in specified party.
 
 <b>With Streamline Messaging Module</b>
+
 `SPECIFIC_HANDLED`
 * Identifier: chat channel identifier.
 * Message to everyone in specified chat channel.

@@ -11,6 +11,6 @@
 ***
 <h3 align="center">Links</h3>
 <div align="center">
-   <a href="https://dsc.gg/streamline"><img src="https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/discord-github-thing.png"></a>
-   <a href="https://www.spigotmc.org/resources/83659/"><img src="https://i.ibb.co/981Wy33/Hnet-com-image-2.png"></a>
+   <a href="https://dsc.gg/streamline"><img src="https://github.com/Streamline-Essentials/StreamlineWiki/blob/main/discord-github-thing.png?raw=true"></a>
+   <a href="https://www.spigotmc.org/resources/83659/"><img src="https://i.ibb.co/981Wy33/Hnet-com-image-2.png?raw=true"></a>
 </div>

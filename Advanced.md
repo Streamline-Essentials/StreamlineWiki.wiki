@@ -1,1 +1,0 @@
-# These pages will have some advanced information about the plugin.

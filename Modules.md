@@ -24,19 +24,23 @@ The core plugin is an adapter for your modules to hook into the server. This mea
 ### Natively-Supported Plugins.
 > * Luckperms.
 > * Geyser.
+> * PlaceholderAPI.
 
 # Download
 These are the current download links to all modules.
 
 ### Streamline Utilities Module
 > This is a module focused on providing helpful features in maintaining a Minecraft server -- especially one using Streamline.
+> 
 > Author: Quaintified
 
 Link: [click here](https://www.spigotmc.org/resources/105543/)
 
 ### Streamline Messaging Module
 > This is a module focused on providing messaging features.
+>
 > Author: Quaintified
+>
 > Currently offers:
 > * Cross-network messaging.
 > * Customizable chat rooms such as, but not limited to: staff chat, builders chat, global, local, or custom.
@@ -46,28 +50,32 @@ Link: [click here](https://www.spigotmc.org/resources/105542/)
 
 ### Streamline Groups Module
 > This is a module focused on providing features regarding groups such as guilds or parties.
+>
 > Author: Quaintified
+>
 > Currently offers:
 > * Cross-network parties and guilds.
->     * Invite, promote, demote, disband, chat.
+    >     * Invite, promote, demote, disband, chat.
 >     * Completely customize groups' roles and their permissions.
 >     * Guild specific:
->         * Rename, customize guild leveling.
+        >         * Rename, customize guild leveling.
 
 Link: [click here](https://www.spigotmc.org/resources/105541/)
 
 ### Streamline Discord Module
 > This is a module focused on providing Discord integration for your server.
+>
 > Author: Quaintified
+>
 > Soft-depends (can hook into, but not required):
 > * Streamline Messaging Module.
 > * Streamline Discord Module.
-> Currently offers:
+    > Currently offers:
 > * Cross-network parties and guilds.
->     * Invite, promote, demote, disband, chat.
+    >     * Invite, promote, demote, disband, chat.
 >     * Completely customize groups' roles and their permissions.
 >     * Guild specific:
->         * Rename, customize guild leveling.
+        >         * Rename, customize guild leveling.
 
 Link: [click here](https://www.spigotmc.org/resources/105540/)
 

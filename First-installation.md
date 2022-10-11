@@ -1,6 +1,6 @@
 ### Table of Contents:
-> * [Key Information](#key_information)
-> * [Basic Installation](#basic_installation)
+> * [Key Information](#key-information)
+> * [Basic Installation](#basic-installation)
 
 # Key Information
 Below is some much-needed information on things such as file locations and some `Streamline` terminology.

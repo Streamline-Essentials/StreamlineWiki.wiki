@@ -1,8 +1,23 @@
 ### Table of Content:
+> * [**Key Information**](#key-information)
 > * [**Installation**](#installation)
 > * [**Bot Setup**](#bot-setup)
 > * [**Plugin Setup**](#plugin-setup)
 > * [**Route Setup**](#setting-and-removing-channel-routes)
+
+# Key Information
+Below is some much-needed information on things such as file locations and some `Streamline` terminology.
+
+| When we say...                                                                                  | We mean...                                                                                                                                                 |
+|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| your plugins folder                                                                             | The `plugins` folder in your server's main folder.                                                                                                         |
+| streamline main folder                                                                          | The `StreamlineAPI` folder in your plugin's folder.<br/>***NOTE:** if you use Velocity, the folder will actually be called* `streamlineapi` *(lowercase)!* |
+| modules folder                                                                                  | The `modules` folder in your streamline main folder.                                                                                                       |
+| module resources folder                                                                         | The `module-resources` folder in your streamline main folder.                                                                                              |
+| `<specified>` module folder<br/>***NOTE:** `<specified>` will be replaced with a module's name* | The `<specified>` folder in your module resources folder                                                                                                   |
+| commands folder                                                                                 | The `commands` folder in your streamline main folder                                                                                                       |
+| module commands folder                                                                          | The `commands` folder in your `<specified>` module folder.<br/>***NOTE:** `<specified>` will be replaced with a module's name*                             |
+
 
 # Introduction
 Ever wanted to **link Discord to your Minecraft server** or **your Minecraft server to Discord**? *Look no further!*

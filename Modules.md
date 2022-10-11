@@ -1,7 +1,7 @@
 ### Table of Contents:
-> * [Introduction](#introduction)
-> * [Download](#download)
-> * [Installation](#installation)
+> * [**Introduction**](#introduction)
+> * [**Download**](#download)
+> * [**Installation**](#installation)
 
 # Introduction
 To put it simply: modules are the yeast to your bread; without them, the Streamline plugin would be nothing more than a shell. Modules are a way to add features to your server (proxies and backend alike) that are fitting for only your server.
@@ -34,7 +34,7 @@ These are the current download links to all modules.
 > 
 > Author: Quaintified
 
-Link: [click here](https://www.spigotmc.org/resources/105543/)
+Link to download: [**click here**](https://www.spigotmc.org/resources/105543/)
 
 ### Streamline Messaging Module
 > This is a module focused on providing messaging features.
@@ -46,7 +46,7 @@ Link: [click here](https://www.spigotmc.org/resources/105543/)
 > * Customizable chat rooms such as, but not limited to: staff chat, builders chat, global, local, or custom.
 > * Ability to add, remove, or block friends. Very similarly to Hypixel.
 
-Link: [click here](https://www.spigotmc.org/resources/105542/)
+Link to download: [**click here**](https://www.spigotmc.org/resources/105542/)
 
 ### Streamline Groups Module
 > This is a module focused on providing features regarding groups such as guilds or parties.
@@ -60,7 +60,7 @@ Link: [click here](https://www.spigotmc.org/resources/105542/)
 >     * Guild specific:
         >         * Rename, customize guild leveling.
 
-Link: [click here](https://www.spigotmc.org/resources/105541/)
+Link to download: [**click here**](https://www.spigotmc.org/resources/105541/)
 
 ### Streamline Discord Module
 > This is a module focused on providing Discord integration for your server.
@@ -77,7 +77,7 @@ Link: [click here](https://www.spigotmc.org/resources/105541/)
 >     * Guild specific:
         >         * Rename, customize guild leveling.
 
-Link: [click here](https://www.spigotmc.org/resources/105540/)
+Link to download: [**click here**](https://www.spigotmc.org/resources/105540/)
 
 # Installation
 ### Recommended Installation (Stops the Server)

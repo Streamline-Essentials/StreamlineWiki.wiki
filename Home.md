@@ -1,7 +1,28 @@
+### Table of Contents:
+> * [**Notice**](#-notice-)
+> * [**Key Information**](#key-information)
+> * [**Introduction To Streamline**](#introduction-to-streamline)
+> * [**More Information**](#needing-more-information)
+> * [**More Links**](#more-links)
+
 # 🚨 NOTICE 🚨
 This wiki is still under construction.
 
 This means that some things might not be up-to-date or may not work correctly! If that is the case, please submit a report on the Discord ([**click here**](https://dsc.gg/streamline))! Thank you!
+
+# Key Information
+Below is some much-needed information on things such as file locations and some `Streamline` terminology.
+
+| When we say...                                                                                  | We mean...                                                                                                                                                 |
+|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| your plugins folder                                                                             | The `plugins` folder in your server's main folder.                                                                                                         |
+| streamline main folder                                                                          | The `StreamlineAPI` folder in your plugin's folder.<br/>***NOTE:** if you use Velocity, the folder will actually be called* `streamlineapi` *(lowercase)!* |
+| modules folder                                                                                  | The `modules` folder in your streamline main folder.                                                                                                       |
+| module resources folder                                                                         | The `module-resources` folder in your streamline main folder.                                                                                              |
+| `<specified>` module folder<br/>***NOTE:** `<specified>` will be replaced with a module's name* | The `<specified>` folder in your module resources folder                                                                                                   |
+| commands folder                                                                                 | The `commands` folder in your streamline main folder                                                                                                       |
+| module commands folder                                                                          | The `commands` folder in your `<specified>` module folder.<br/>***NOTE:** `<specified>` will be replaced with a module's name*                             |
+
 
 # Introduction to Streamline
 
@@ -48,10 +69,10 @@ Literally *anything*.
 
 Find more info about these modules here: [**click here**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Modules)
 
-### Needing More Information?
+# Needing More Information?
 For more information look on the `sidebar` (on the right of this page).
 
-## More Links
+# More Links
 The SpigotMC plugin link: [**click here**](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)
 
 The Verified Modules (programmed by the developers of this plugin): [**click here**](https://www.mediafire.com/folder/fmduksvzxqlcu/modules)

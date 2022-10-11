@@ -1,7 +1,22 @@
 ### Table of Contents:
+> * [**Key Information**](#key-information)
 > * [**Introduction**](#introduction)
 > * [**Download**](#download)
 > * [**Installation**](#installation)
+
+# Key Information
+Below is some much-needed information on things such as file locations and some `Streamline` terminology.
+
+| When we say...                                                                                  | We mean...                                                                                                                                                 |
+|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| your plugins folder                                                                             | The `plugins` folder in your server's main folder.                                                                                                         |
+| streamline main folder                                                                          | The `StreamlineAPI` folder in your plugin's folder.<br/>***NOTE:** if you use Velocity, the folder will actually be called* `streamlineapi` *(lowercase)!* |
+| modules folder                                                                                  | The `modules` folder in your streamline main folder.                                                                                                       |
+| module resources folder                                                                         | The `module-resources` folder in your streamline main folder.                                                                                              |
+| `<specified>` module folder<br/>***NOTE:** `<specified>` will be replaced with a module's name* | The `<specified>` folder in your module resources folder                                                                                                   |
+| commands folder                                                                                 | The `commands` folder in your streamline main folder                                                                                                       |
+| module commands folder                                                                          | The `commands` folder in your `<specified>` module folder.<br/>***NOTE:** `<specified>` will be replaced with a module's name*                             |
+
 
 # Introduction
 To put it simply: modules are the yeast to your bread; without them, the Streamline plugin would be nothing more than a shell. Modules are a way to add features to your server (proxies and backend alike) that are fitting for only your server.

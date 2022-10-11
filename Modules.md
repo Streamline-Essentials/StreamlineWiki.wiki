@@ -98,15 +98,15 @@ Link to download: [**click here**](https://www.spigotmc.org/resources/105540/)
 ### Recommended Installation (Stops the Server)
 1. Download the module.
 2. Stop your server.
-3. Put the module (`.jar` file) into your `plugins/StreamlineAPI/modules` folder. (`plugins/streamlineapi/modules` if on Velocity.)
+3. Put the module (`.jar` file) into your modules folder.
 4. Start your server.
 5. Stop your server again.
-6. Configure the module by looking in the `plugins/StreamlineAPI/module-resources` folder and finding the folder with the module's name. (`plugins/streamlineapi/module-resources` if on Velocity.)
+6. Configure the module by looking in the module resources folder and finding the folder with the module's name.
 7. Start your server again.
 
 ### Soft Installation (Does NOT Stop the Server)
 1. Download the module.
-2. Put the module (`.jar` file) into your `plugins/StreamlineAPI/modules` folder. (`plugins/streamlineapi/modules` if on Velocity.)
+2. Put the module (`.jar` file) into your modules folder.
 3. Run the command `module reapply` from your server's console.
-4. Configure the module by looking in the `plugins/StreamlineAPI/module-resources` folder and finding the folder with the module's name. (`plugins/streamlineapi/module-resources` if on Velocity.)
+4. Configure the module by looking in the module resources folder and finding the folder with the module's name.
 5. Run the command `module reapply` from your server's console again.

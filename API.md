@@ -1,9 +1,8 @@
-### Table of Content:
-> * [**Key Information**](#key-information)
-> * [**Installation**](#installation)
-> * [**Bot Setup**](#bot-setup)
-> * [**Plugin Setup**](#plugin-setup)
-> * [**Route Setup**](#setting-and-removing-channel-routes)
+### Table of Contents:
+> * [**Requirements**](#requirements)
+> * [**Repositories**](#repositories)
+> * [**Dependencies**](#dependencies)
+> * [**Deeper Dive**](#deeper_dive)
 
 # Requirements
 * You will need to have basic programming knowledge.
@@ -12,7 +11,7 @@
   * This tutorial will be using IntelliJ IDEA.
 
 # Repositories
-Gradle:
+### Gradle
 ```groovy
 repositories {
     mavenCentral()
@@ -20,6 +19,23 @@ repositories {
     maven { url = 'https://oss.sonatype.org/content/repositories/central' }
     maven { url = 'https://jitpack.io' }
 }
+```
+### Maven
+```xml
+<repositories>
+    <repository>
+        <id>sonatype-snapshots</id>
+        <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </repository>
+    <repository>
+        <id>sonatype-central</id>
+        <url>https://oss.sonatype.org/content/repositories/central</url>
+    </repository>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 ```
 
 # Dependencies
@@ -35,7 +51,7 @@ dependencies {
 ```
 
 Spigot Core (for development with Spigot):
-###### Note: The Spigot Core has the Main Core inside it -- so you don't need to add the Main Core as a dependency.
+###### Note: The Spigot Core has the Main Core inside it (so you don't need to add the Main Core as a dependency).
 ```groovy
 dependencies {
     compileOnly "net.luckperms:api:5.4"
@@ -44,6 +60,43 @@ dependencies {
     annotationProcessor("com.github.Streamline-Essentials.StreamlineCore:StreamlineCore-BAPI:main-SNAPSHOT")
 }
 ```
+### Maven
+Main Core:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>net.luckperms</groupId>
+        <artifactId>api</artifactId>
+        <version>5.4</version>
+        <scope>provided</scope>
+    </dependency>
+    <dependency>
+        <groupId>com.github.Streamline-Essentials.StreamlineCore</groupId>
+        <artifactId>StreamlineCore-API</artifactId>
+        <version>main-SNAPSHOT</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
 
+Spigot Core (for development with Spigot):
+###### Note: The Spigot Core has the Main Core inside it -- so you don't need to add the Main Core as a dependency.
+```xml
+<dependencies>
+    <dependency>
+        <groupId>net.luckperms</groupId>
+        <artifactId>api</artifactId>
+        <version>5.4</version>
+        <scope>provided</scope>
+    </dependency>
+    <dependency>
+        <groupId>com.github.Streamline-Essentials.StreamlineCore</groupId>
+        <artifactId>StreamlineCore-BAPI</artifactId>
+        <version>main-SNAPSHOT</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
 # Deeper Dive
 * Clone the ``ExampleModule`` repository from [here](https://github.com/Streamline-Essentials/ExampleModule).
+* More will be added later!

@@ -73,8 +73,8 @@ Find more info about these modules here: [**click here**](https://github.com/Str
 For more information look on the `sidebar` (on the right of this page).
 
 # More Links
-The SpigotMC plugin link: [**click here**](https://www.spigotmc.org/resources/streamline-unlock-your-proxys-core-velocity-bungeecord-spigot-geyser-mc-1-7.83659/)
+The SpigotMC plugin link: [**click here**](https://www.spigotmc.org/resources/83659/)
 
-The Verified Modules (programmed by the developers of this plugin): [**click here**](https://www.mediafire.com/folder/fmduksvzxqlcu/modules)
+The Verified Modules (programmed by the developers of this plugin): [**click here**](https://www.spigotmc.org/resources/authors/393831/)
 
 The Discord link: [**click here**](https://dsc.gg/streamline)

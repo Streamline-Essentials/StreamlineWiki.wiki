@@ -6,6 +6,10 @@
 * [**First Installation**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/First-Installation)
 * [**Commands and Permissions**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Commands-&-Permissions)
 
+***Advanced***
+* [**Messages**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Message-Formatting)
+  * Look here if you want fancy messages! (Clickables, Hoverables, More.)
+
 ***Module Specific***
 * [**Modules**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Modules)
 * [**Discord Setup**](https://github.com/Streamline-Essentials/StreamlineWiki/wiki/Discord-Setup)
